@@ -1,0 +1,7 @@
+div{
+    height:300px;
+    width:500px;
+    background-color:rgb(210, 180, 124);
+    padding:20px; /*Padding is some thing determine the space between the content and the border */
+    margin:20px; /*Margin is some thing determine the space between the border and the other element */
+}

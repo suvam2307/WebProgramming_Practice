@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form>
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+        <br>
+       <div>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
+        </div>
+       <input type="checkbox" id="subscribe" name="subscribe">
+       <label for="subscribe">Subscribe to newsletter</label>
+       <br>
+       <div>
+        Your favorite color:
+       <input type="radio" id="option1" name="options" value="Red">Red
+       <input type="radio" id="option2" name="options" value="Blue">Blue
+      <input type="radio" id="option2" name="options" value="Green">Green
+       </div>
+       <br>
+       <input type="file" id="file" name="file">
+       <br>
+       <div>
+        <input name="country" list="countries" placeholder="Select your country">
+        <datalist id="countries">
+            <option value="USA">
+            <option value="Canada">
+            <option value="UK">
+            <option value="Australia">
+            <option value="India">
+       </div>
+    
+       <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
