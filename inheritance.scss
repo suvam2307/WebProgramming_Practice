@@ -1,0 +1,27 @@
+%message{
+    font-family:  sans-serif;
+    font-size: 20px;
+    border:1px solid black;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+    background-color: #f0f0f0;
+}
+
+.success{
+    @extend %message;
+    border-color: green;
+    background-color: lightgreen; 
+}
+
+.Warning{
+    @extend %message;
+    border-color: orange;
+   background-color: lightyellow;
+}
+
+.Error{
+    @extend %message;
+    border-color: red;
+    background-color: lightcoral;
+}

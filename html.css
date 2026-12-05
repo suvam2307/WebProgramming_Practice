@@ -1,0 +1,22 @@
+div p {
+  color: blue;
+  font-size: 20px;
+}
+div ol {
+  color: red;
+  font-size: 25px;
+}
+div ul {
+  color: green;
+  font-size: 30px;
+}
+
+ul {
+  color: blue;
+  font-size: 10px;
+}
+
+ol {
+  color: blue;
+  font-size: 10px;
+}/*# sourceMappingURL=html.css.map */
