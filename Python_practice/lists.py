@@ -26,3 +26,5 @@ print(names)
 
 names3=names.copy() #copying the list to another list
 print(names3)
+
+print(f"The length of the list is :{len(names)}")
