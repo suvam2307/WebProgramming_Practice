@@ -13,3 +13,4 @@ print(houses["harry"]) #accessing the value of a key in the dictionary
 #to remove a key-value pair from the dictionary we can use pop method
 houses.pop("Ron") #removing the key-value pair with key "Ron" from the dictionary
 print(houses)
+
