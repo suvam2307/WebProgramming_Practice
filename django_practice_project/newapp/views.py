@@ -5,4 +5,10 @@ from django.shortcuts import render
 #Inside  the application the views.py file, we will create a function called index that will render the index.html template. The function takes a request object as an argument and returns a response object that contains the rendered template.
 
 def index(request):
-    return HttpResponse("Hello, world. You're at the newapp index.")
+    return render(request,"newapp/index.html")
+
+def suvam(request):
+    return(HttpResponse("Hello,suvam."))
+
+def greet(request,name):
+    return(HttpResponse(f"hello,{name.capitalize()} welcome to my website."))
