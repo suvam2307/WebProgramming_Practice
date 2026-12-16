@@ -11,4 +11,6 @@ def suvam(request):
     return(HttpResponse("Hello,suvam."))
 
 def greet(request,name):
-    return(HttpResponse(f"hello,{name.capitalize()} welcome to my website."))
+    return( render(request,"newapp/greet.html",{
+        "name":name.capitalize()
+    }))
